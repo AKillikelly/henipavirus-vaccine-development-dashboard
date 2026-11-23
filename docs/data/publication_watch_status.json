@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T17:12:46Z",
+  "generated_at": "2026-11-23T19:23:22Z",
   "publication_statuses": [
     {
       "system": "Europe PMC",
@@ -8,10 +8,19 @@
       "query": "\"ChAdOx1 NipahB\" OR \"ChAdOx1 NiV\"",
       "url": "https://europepmc.org/search?query=%22ChAdOx1%20NipahB%22%20OR%20%22ChAdOx1%20NiV%22",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:25Z",
+      "checked_at": "2026-11-23T19:21:22Z",
       "ok": true,
-      "result_count": 32,
+      "result_count": 33,
       "top_results": [
+        {
+          "title": "Transmission dynamics of Nipah virus in Bangladesh and India, 2001-2026: Systematic review and inference on reproduction number, offspring dispersion, and serial interval.",
+          "journal": "PLoS Negl Trop Dis",
+          "year": "2026",
+          "pmid": "43008051",
+          "doi": "10.1371/journal.pntd.0014876",
+          "source": "MED",
+          "first_publication_date": "2026-11-10"
+        },
         {
           "title": "Information nudging, attitude, and protective behaviours against Nipah virus in India, 2026: a national experimental survey.",
           "journal": "J Glob Health",
@@ -47,15 +56,6 @@
           "doi": "10.1016/j.imj.2026.100279",
           "source": "MED",
           "first_publication_date": "2026-07-31"
-        },
-        {
-          "title": "Henipavirus evidence gaps: a Rapid Research Needs Appraisal.",
-          "journal": "BMJ Public Health",
-          "year": "2026",
-          "pmid": "42422560",
-          "doi": "10.1136/bmjph-2025-004195",
-          "source": "MED",
-          "first_publication_date": "2026-07-06"
         }
       ],
       "error": null,
@@ -68,7 +68,7 @@
       "query": "PHV02 Nipah vaccine",
       "url": "https://europepmc.org/search?query=PHV02%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:26Z",
+      "checked_at": "2026-11-23T19:21:33Z",
       "ok": true,
       "result_count": 33,
       "top_results": [
@@ -128,7 +128,7 @@
       "query": "\"HeV-sG-V\" Nipah vaccine",
       "url": "https://europepmc.org/search?query=%22HeV-sG-V%22%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:27Z",
+      "checked_at": "2026-11-23T19:21:46Z",
       "ok": true,
       "result_count": 27,
       "top_results": [
@@ -188,7 +188,7 @@
       "query": "\"mRNA-1215\" Nipah",
       "url": "https://europepmc.org/search?query=%22mRNA-1215%22%20Nipah",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:28Z",
+      "checked_at": "2026-11-23T19:22:03Z",
       "ok": true,
       "result_count": 70,
       "top_results": [
@@ -248,10 +248,19 @@
       "query": "Gennova self-amplifying mRNA Nipah vaccine",
       "url": "https://europepmc.org/search?query=Gennova%20self-amplifying%20mRNA%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:29Z",
+      "checked_at": "2026-11-23T19:22:06Z",
       "ok": true,
-      "result_count": 3,
+      "result_count": 4,
       "top_results": [
+        {
+          "title": "Self-Amplifying RNA Vaccines After the First Approvals: Technology, Development Landscape, and Regulatory Science Considerations.",
+          "journal": "Int J Mol Sci",
+          "year": "2026",
+          "pmid": "43027709",
+          "doi": "10.3390/ijms27219457",
+          "source": "MED",
+          "first_publication_date": "2026-10-23"
+        },
         {
           "title": "Clinical development of therapeutic mRNA applications.",
           "journal": "Mol Ther",
@@ -290,7 +299,7 @@
       "query": "\"MV-NiV\" Nipah vaccine",
       "url": "https://europepmc.org/search?query=%22MV-NiV%22%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:43Z",
+      "checked_at": "2026-11-23T19:22:07Z",
       "ok": true,
       "result_count": 4,
       "top_results": [
@@ -341,7 +350,7 @@
       "query": "CD40 Nipah vaccine",
       "url": "https://europepmc.org/search?query=CD40%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:43Z",
+      "checked_at": "2026-11-23T19:22:09Z",
       "ok": true,
       "result_count": 84,
       "top_results": [
@@ -401,10 +410,28 @@
       "query": "Nipah nanoparticle vaccine",
       "url": "https://europepmc.org/search?query=Nipah%20nanoparticle%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:44Z",
+      "checked_at": "2026-11-23T19:22:10Z",
       "ok": true,
       "result_count": 407,
       "top_results": [
+        {
+          "title": "mRNA-Lipid Nanoparticle Vaccines for Infectious Diseases: Mechanisms of Action and Translational Progress",
+          "journal": null,
+          "year": "2026",
+          "pmid": null,
+          "doi": "10.20944/preprints202611.1636.v1",
+          "source": "PPR",
+          "first_publication_date": "2026-11-17"
+        },
+        {
+          "title": "CAR immunotherapy for cancer: from ex vivo manufacturing to in vivo immune cell engineering.",
+          "journal": "Exp Hematol Oncol",
+          "year": "2026",
+          "pmid": "43021386",
+          "doi": "10.1186/s40164-026-00858-1",
+          "source": "MED",
+          "first_publication_date": "2026-11-12"
+        },
         {
           "title": "Therapeutic and Prophylactic Agents for Viral Diseases: Current Status, Challenges, and Future Prospects.",
           "journal": "MedComm (2020)",
@@ -424,29 +451,11 @@
           "first_publication_date": "2026-10-23"
         },
         {
-          "title": "Functional and acid-stability constraints on the Junin virus glycoprotein complex",
-          "journal": "bioRxiv",
-          "year": "2026",
-          "pmid": null,
-          "doi": null,
-          "source": "PMC",
-          "first_publication_date": "2026-10-23"
-        },
-        {
           "title": "The evolving landscape of hybrid viral vector architectures: a persisting niche.",
           "journal": "Front Bioeng Biotechnol",
           "year": "2026",
           "pmid": "42964595",
           "doi": "10.3389/fbioe.2026.1900662",
-          "source": "MED",
-          "first_publication_date": "2026-10-16"
-        },
-        {
-          "title": "Multi-pathogen and combination vaccines for biodefense pathogens.",
-          "journal": "Front Immunol",
-          "year": "2026",
-          "pmid": "42964573",
-          "doi": "10.3389/fimmu.2026.1945700",
           "source": "MED",
           "first_publication_date": "2026-10-16"
         }
@@ -461,7 +470,7 @@
       "query": "broad henipavirus Fc vaccine",
       "url": "https://europepmc.org/search?query=broad%20henipavirus%20Fc%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:45Z",
+      "checked_at": "2026-11-23T19:22:11Z",
       "ok": true,
       "result_count": 194,
       "top_results": [
@@ -521,10 +530,28 @@
       "query": "Nipah virus-like particle vaccine",
       "url": "https://europepmc.org/search?query=Nipah%20virus-like%20particle%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:46Z",
+      "checked_at": "2026-11-23T19:22:13Z",
       "ok": true,
-      "result_count": 1169,
+      "result_count": 1172,
       "top_results": [
+        {
+          "title": "Viral persistence and post-acute outcomes following high-consequence negative-sense RNA virus infections.",
+          "journal": "Virulence",
+          "year": "2026",
+          "pmid": "43042803",
+          "doi": "10.1080/21505594.2026.2757948",
+          "source": "MED",
+          "first_publication_date": "2026-11-17"
+        },
+        {
+          "title": "CAR immunotherapy for cancer: from ex vivo manufacturing to in vivo immune cell engineering.",
+          "journal": "Exp Hematol Oncol",
+          "year": "2026",
+          "pmid": "43021386",
+          "doi": "10.1186/s40164-026-00858-1",
+          "source": "MED",
+          "first_publication_date": "2026-11-12"
+        },
         {
           "title": "Therapeutic and Prophylactic Agents for Viral Diseases: Current Status, Challenges, and Future Prospects.",
           "journal": "MedComm (2020)",
@@ -544,31 +571,13 @@
           "first_publication_date": "2026-10-28"
         },
         {
-          "title": "The evolving landscape of hybrid viral vector architectures: a persisting niche.",
-          "journal": "Front Bioeng Biotechnol",
+          "title": "Self-Amplifying RNA Vaccines After the First Approvals: Technology, Development Landscape, and Regulatory Science Considerations.",
+          "journal": "Int J Mol Sci",
           "year": "2026",
-          "pmid": "42964595",
-          "doi": "10.3389/fbioe.2026.1900662",
+          "pmid": "43027709",
+          "doi": "10.3390/ijms27219457",
           "source": "MED",
-          "first_publication_date": "2026-10-16"
-        },
-        {
-          "title": "Multi-pathogen and combination vaccines for biodefense pathogens.",
-          "journal": "Front Immunol",
-          "year": "2026",
-          "pmid": "42964573",
-          "doi": "10.3389/fimmu.2026.1945700",
-          "source": "MED",
-          "first_publication_date": "2026-10-16"
-        },
-        {
-          "title": "A dual-glycoprotein-targeting bispecific nanoantibody confers potent neutralization against Nipah virus.",
-          "journal": "Virol Sin",
-          "year": "2026",
-          "pmid": "42849849",
-          "doi": "10.1016/j.virs.2026.09.014",
-          "source": "MED",
-          "first_publication_date": "2026-10-09"
+          "first_publication_date": "2026-10-23"
         }
       ],
       "error": null,
@@ -581,7 +590,7 @@
       "query": "DNA-launched Nipah virus vaccines therapeutics",
       "url": "https://europepmc.org/search?query=DNA-launched%20Nipah%20virus%20vaccines%20therapeutics",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:11:57Z",
+      "checked_at": "2026-11-23T19:22:13Z",
       "ok": true,
       "result_count": 102,
       "top_results": [
@@ -641,7 +650,7 @@
       "query": "live attenuated Nipah vaccine",
       "url": "https://europepmc.org/search?query=live%20attenuated%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:03Z",
+      "checked_at": "2026-11-23T19:22:14Z",
       "ok": true,
       "result_count": 1231,
       "top_results": [
@@ -655,12 +664,12 @@
           "first_publication_date": "2026-11-09"
         },
         {
-          "title": "Functional and acid-stability constraints on the Junin virus glycoprotein complex",
-          "journal": "bioRxiv",
+          "title": "Self-Amplifying RNA Vaccines After the First Approvals: Technology, Development Landscape, and Regulatory Science Considerations.",
+          "journal": "Int J Mol Sci",
           "year": "2026",
-          "pmid": null,
-          "doi": null,
-          "source": "PMC",
+          "pmid": "43027709",
+          "doi": "10.3390/ijms27219457",
+          "source": "MED",
           "first_publication_date": "2026-10-23"
         },
         {
@@ -701,7 +710,7 @@
       "query": "Equivac HeV Hendra vaccine",
       "url": "https://europepmc.org/search?query=Equivac%20HeV%20Hendra%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:04Z",
+      "checked_at": "2026-11-23T19:22:36Z",
       "ok": true,
       "result_count": 95,
       "top_results": [
@@ -761,7 +770,7 @@
       "query": "Cedar virus surrogate henipavirus",
       "url": "https://europepmc.org/search?query=Cedar%20virus%20surrogate%20henipavirus",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:05Z",
+      "checked_at": "2026-11-23T19:22:37Z",
       "ok": true,
       "result_count": 48,
       "top_results": [
@@ -821,7 +830,7 @@
       "query": "Ghanaian bat henipavirus Mojiang Angavokely vaccine",
       "url": "https://europepmc.org/search?query=Ghanaian%20bat%20henipavirus%20Mojiang%20Angavokely%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:12Z",
+      "checked_at": "2026-11-23T19:22:41Z",
       "ok": true,
       "result_count": 4,
       "top_results": [
@@ -872,7 +881,7 @@
       "query": "Salt Gully virus henipavirus",
       "url": "https://europepmc.org/search?query=%22Salt%20Gully%20virus%22%20henipavirus",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:13Z",
+      "checked_at": "2026-11-23T19:22:48Z",
       "ok": true,
       "result_count": 7,
       "top_results": [
@@ -932,10 +941,19 @@
       "query": "m102.4 henipavirus phase 1",
       "url": "https://europepmc.org/search?query=m102.4%20henipavirus%20phase%201",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:20Z",
+      "checked_at": "2026-11-23T19:22:56Z",
       "ok": true,
-      "result_count": 130,
+      "result_count": 131,
       "top_results": [
+        {
+          "title": "Viral persistence and post-acute outcomes following high-consequence negative-sense RNA virus infections.",
+          "journal": "Virulence",
+          "year": "2026",
+          "pmid": "43042803",
+          "doi": "10.1080/21505594.2026.2757948",
+          "source": "MED",
+          "first_publication_date": "2026-11-17"
+        },
         {
           "title": "Targeted Medical Interventions for the Prevention and Treatment of Viral Hemorrhagic Fever: A Rapid Systematic Review of Updated Intelligence from the 74th Annual Meeting of the American Society of Tropical Medicine and Hygiene.",
           "journal": "Trop Med Infect Dis",
@@ -971,15 +989,6 @@
           "doi": "10.1371/journal.ppat.1014646",
           "source": "MED",
           "first_publication_date": "2026-09-22"
-        },
-        {
-          "title": "Nipah Virus: A Neurotropic Zoonosis-From Molecular Biology to Clinical Manifestations and Translational Advances.",
-          "journal": "Viruses",
-          "year": "2026",
-          "pmid": "42797791",
-          "doi": "10.3390/v18090958",
-          "source": "MED",
-          "first_publication_date": "2026-09-01"
         }
       ],
       "error": null,
@@ -992,7 +1001,7 @@
       "query": "MBP1F5 Nipah",
       "url": "https://europepmc.org/search?query=MBP1F5%20Nipah",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:20Z",
+      "checked_at": "2026-11-23T19:22:57Z",
       "ok": true,
       "result_count": 3,
       "top_results": [
@@ -1034,7 +1043,7 @@
       "query": "remdesivir Nipah virus African green monkeys",
       "url": "https://europepmc.org/search?query=remdesivir%20Nipah%20virus%20African%20green%20monkeys",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:30Z",
+      "checked_at": "2026-11-23T19:23:10Z",
       "ok": true,
       "result_count": 81,
       "top_results": [
@@ -1094,7 +1103,7 @@
       "query": "favipiravir Nipah hamster",
       "url": "https://europepmc.org/search?query=favipiravir%20Nipah%20hamster",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-16T17:12:34Z",
+      "checked_at": "2026-11-23T19:23:21Z",
       "ok": true,
       "result_count": 107,
       "top_results": [
