@@ -1,6 +1,6 @@
 # Dashboard update report
 
-Generated: 2026-11-23T19:23:22Z
+Generated: 2026-11-30T20:24:54Z
 Mode: network_refresh
 Records: 21
 Sources checked: 80
@@ -76,13 +76,13 @@ Review flags: 36
 - **warning** `niv-dna-preclinical` — Source returned HTTP 403: https://europepmc.org/search?query=DNA-launched%20Nipah%20virus%20vaccines%20therapeutics
 - **warning** `niv-live-attenuated-preclinical` — Source returned HTTP 403: https://www.niaid.nih.gov/research/vsv-based-nipah-virus-vaccine
 - **warning** `niv-live-attenuated-preclinical` — Source returned HTTP 403: https://europepmc.org/search?query=live%20attenuated%20Nipah%20vaccine
-- **warning** `hev-equivac-veterinary-licensed` — Source returned HTTP 503: https://www.csiro.au/en/news/all/articles/2012/november/hendra-vaccine
+- **warning** `hev-equivac-veterinary-licensed` — Source returned HTTP 404: https://www.csiro.au/en/news/all/articles/2012/november/hendra-vaccine
+- **review** `hev-equivac-veterinary-licensed` — Source title may indicate a stale/broken page: 404 - Page not found - CSIRO
 - **warning** `hev-equivac-veterinary-licensed` — Source returned HTTP 403: https://europepmc.org/search?query=Equivac%20HeV%20Hendra%20vaccine
-- **warning** `cedar-research-surrogate-only` — Source fetch error for https://grantome.com/grant/NIH/R21-AI137813-02: ReadTimeout: HTTPSConnectionPool(host='grantome.com', port=443): Read timed out. (read timeout=25)
 - **warning** `cedar-research-surrogate-only` — Source returned HTTP 403: https://europepmc.org/search?query=Cedar%20virus%20surrogate%20henipavirus
 - **warning** `ghv-mojv-angv-surveillance-only` — Source returned HTTP 403: https://journals.asm.org/doi/10.1128/jvi.00921-22
 - **warning** `ghv-mojv-angv-surveillance-only` — Source returned HTTP 403: https://europepmc.org/search?query=Ghanaian%20bat%20henipavirus%20Mojiang%20Angavokely%20vaccine
-- **warning** `salt-gully-surveillance-only` — Source returned HTTP 503: https://www.csiro.au/en/news/all/news/2025/september/salt-gully-virus
+- **warning** `ghv-mojv-angv-surveillance-only` — Publication watch error for non-NiV-HeV-surveillance: HTTPError: 503 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Ghanaian+bat+henipavirus+Mojiang+Angavokely+vaccine&format=json&pageSize=5&sort=FIRST_PDATE_D+desc
 - **warning** `salt-gully-surveillance-only` — Source returned HTTP 403: https://europepmc.org/search?query=%22Salt%20Gully%20virus%22%20henipavirus
 - **warning** `tx-m1024-phase1-results-published` — Source returned HTTP 403: https://doi.org/10.1016/S1473-3099(19)30634-6
 - **warning** `tx-m1024-phase1-results-published` — Source returned HTTP 403: https://europepmc.org/search?query=m102.4%20henipavirus%20phase%201
@@ -103,26 +103,26 @@ Review flags: 36
 
 ## Publication watches
 
-- `ChAdOx1-NipahB`: 33 hits
-- `PHV02`: 33 hits
-- `HeV-sG-V`: 27 hits
-- `mRNA-1215`: 70 hits
+- `ChAdOx1-NipahB`: 34 hits
+- `PHV02`: 35 hits
+- `HeV-sG-V`: 28 hits
+- `mRNA-1215`: 73 hits
 - `Gennova-saRNA-Nipah`: 4 hits
 - `MV-NiV`: 4 hits
 - `CD40-NiV`: 84 hits
-- `Nipah-nanoparticle`: 407 hits
-- `broad-henipavirus-Fc`: 194 hits
-- `Nipah-VLP`: 1172 hits
+- `Nipah-nanoparticle`: 411 hits
+- `broad-henipavirus-Fc`: 195 hits
+- `Nipah-VLP`: 1176 hits
 - `DNA-launched-Nipah`: 102 hits
-- `live-attenuated-Nipah`: 1231 hits
+- `live-attenuated-Nipah`: 1236 hits
 - `Equivac-HeV`: 95 hits
 - `Cedar-surrogate`: 48 hits
-- `non-NiV-HeV-surveillance`: 4 hits
+- `non-NiV-HeV-surveillance`: HTTPError: 503 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Ghanaian+bat+henipavirus+Mojiang+Angavokely+vaccine&format=json&pageSize=5&sort=FIRST_PDATE_D+desc
 - `Salt-Gully-virus`: 7 hits
-- `m102.4`: 131 hits
+- `m102.4`: 134 hits
 - `MBP1F5`: 3 hits
-- `remdesivir-Nipah`: 81 hits
-- `favipiravir-Nipah`: 107 hits
+- `remdesivir-Nipah`: 84 hits
+- `favipiravir-Nipah`: 109 hits
 
 ## Source domains
 
