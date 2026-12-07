@@ -1,12 +1,12 @@
 # Dashboard update report
 
-Generated: 2026-11-30T20:24:54Z
+Generated: 2026-12-07T20:56:39Z
 Mode: network_refresh
 Records: 21
 Sources checked: 80
 Registry watches: 7
 Publication watches: 20
-Review flags: 36
+Review flags: 35
 
 ## Stage counts
 
@@ -82,7 +82,6 @@ Review flags: 36
 - **warning** `cedar-research-surrogate-only` — Source returned HTTP 403: https://europepmc.org/search?query=Cedar%20virus%20surrogate%20henipavirus
 - **warning** `ghv-mojv-angv-surveillance-only` — Source returned HTTP 403: https://journals.asm.org/doi/10.1128/jvi.00921-22
 - **warning** `ghv-mojv-angv-surveillance-only` — Source returned HTTP 403: https://europepmc.org/search?query=Ghanaian%20bat%20henipavirus%20Mojiang%20Angavokely%20vaccine
-- **warning** `ghv-mojv-angv-surveillance-only` — Publication watch error for non-NiV-HeV-surveillance: HTTPError: 503 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Ghanaian+bat+henipavirus+Mojiang+Angavokely+vaccine&format=json&pageSize=5&sort=FIRST_PDATE_D+desc
 - **warning** `salt-gully-surveillance-only` — Source returned HTTP 403: https://europepmc.org/search?query=%22Salt%20Gully%20virus%22%20henipavirus
 - **warning** `tx-m1024-phase1-results-published` — Source returned HTTP 403: https://doi.org/10.1016/S1473-3099(19)30634-6
 - **warning** `tx-m1024-phase1-results-published` — Source returned HTTP 403: https://europepmc.org/search?query=m102.4%20henipavirus%20phase%201
@@ -110,18 +109,18 @@ Review flags: 36
 - `Gennova-saRNA-Nipah`: 4 hits
 - `MV-NiV`: 4 hits
 - `CD40-NiV`: 84 hits
-- `Nipah-nanoparticle`: 411 hits
-- `broad-henipavirus-Fc`: 195 hits
-- `Nipah-VLP`: 1176 hits
+- `Nipah-nanoparticle`: 413 hits
+- `broad-henipavirus-Fc`: 197 hits
+- `Nipah-VLP`: 1178 hits
 - `DNA-launched-Nipah`: 102 hits
-- `live-attenuated-Nipah`: 1236 hits
+- `live-attenuated-Nipah`: 1241 hits
 - `Equivac-HeV`: 95 hits
 - `Cedar-surrogate`: 48 hits
-- `non-NiV-HeV-surveillance`: HTTPError: 503 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Ghanaian+bat+henipavirus+Mojiang+Angavokely+vaccine&format=json&pageSize=5&sort=FIRST_PDATE_D+desc
+- `non-NiV-HeV-surveillance`: 4 hits
 - `Salt-Gully-virus`: 7 hits
-- `m102.4`: 134 hits
+- `m102.4`: 135 hits
 - `MBP1F5`: 3 hits
-- `remdesivir-Nipah`: 84 hits
+- `remdesivir-Nipah`: 85 hits
 - `favipiravir-Nipah`: 109 hits
 
 ## Source domains

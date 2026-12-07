@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:24:54Z",
+  "generated_at": "2026-12-07T20:56:39Z",
   "publication_statuses": [
     {
       "system": "Europe PMC",
@@ -8,7 +8,7 @@
       "query": "\"ChAdOx1 NipahB\" OR \"ChAdOx1 NiV\"",
       "url": "https://europepmc.org/search?query=%22ChAdOx1%20NipahB%22%20OR%20%22ChAdOx1%20NiV%22",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:00Z",
+      "checked_at": "2026-12-07T20:53:46Z",
       "ok": true,
       "result_count": 34,
       "top_results": [
@@ -68,7 +68,7 @@
       "query": "PHV02 Nipah vaccine",
       "url": "https://europepmc.org/search?query=PHV02%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:01Z",
+      "checked_at": "2026-12-07T20:53:55Z",
       "ok": true,
       "result_count": 35,
       "top_results": [
@@ -128,7 +128,7 @@
       "query": "\"HeV-sG-V\" Nipah vaccine",
       "url": "https://europepmc.org/search?query=%22HeV-sG-V%22%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:02Z",
+      "checked_at": "2026-12-07T20:54:14Z",
       "ok": true,
       "result_count": 28,
       "top_results": [
@@ -188,7 +188,7 @@
       "query": "\"mRNA-1215\" Nipah",
       "url": "https://europepmc.org/search?query=%22mRNA-1215%22%20Nipah",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:11Z",
+      "checked_at": "2026-12-07T20:54:35Z",
       "ok": true,
       "result_count": 73,
       "top_results": [
@@ -248,7 +248,7 @@
       "query": "Gennova self-amplifying mRNA Nipah vaccine",
       "url": "https://europepmc.org/search?query=Gennova%20self-amplifying%20mRNA%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:19Z",
+      "checked_at": "2026-12-07T20:54:55Z",
       "ok": true,
       "result_count": 4,
       "top_results": [
@@ -299,7 +299,7 @@
       "query": "\"MV-NiV\" Nipah vaccine",
       "url": "https://europepmc.org/search?query=%22MV-NiV%22%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:20Z",
+      "checked_at": "2026-12-07T20:54:56Z",
       "ok": true,
       "result_count": 4,
       "top_results": [
@@ -350,7 +350,7 @@
       "query": "CD40 Nipah vaccine",
       "url": "https://europepmc.org/search?query=CD40%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:25Z",
+      "checked_at": "2026-12-07T20:54:58Z",
       "ok": true,
       "result_count": 84,
       "top_results": [
@@ -410,9 +410,9 @@
       "query": "Nipah nanoparticle vaccine",
       "url": "https://europepmc.org/search?query=Nipah%20nanoparticle%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:31Z",
+      "checked_at": "2026-12-07T20:55:19Z",
       "ok": true,
-      "result_count": 411,
+      "result_count": 413,
       "top_results": [
         {
           "title": "Proteolysis-targeting chimeras (PROTACs) in cancer, inflammatory, and viral diseases.",
@@ -433,6 +433,15 @@
           "first_publication_date": "2026-11-19"
         },
         {
+          "title": "mRNA vaccines for zoonotic and veterinary diseases: translational barriers, delivery innovations, and strategic integration within the One Health framework.",
+          "journal": "Front Vet Sci",
+          "year": "2026",
+          "pmid": "43122160",
+          "doi": "10.3389/fvets.2026.1971000",
+          "source": "MED",
+          "first_publication_date": "2026-11-17"
+        },
+        {
           "title": "mRNA-Lipid Nanoparticle Vaccines for Infectious Diseases: Mechanisms of Action and Translational Progress",
           "journal": null,
           "year": "2026",
@@ -449,15 +458,6 @@
           "doi": "10.3390/molecules31224080",
           "source": "MED",
           "first_publication_date": "2026-11-12"
-        },
-        {
-          "title": "CAR immunotherapy for cancer: from ex vivo manufacturing to in vivo immune cell engineering.",
-          "journal": "Exp Hematol Oncol",
-          "year": "2026",
-          "pmid": "43021386",
-          "doi": "10.1186/s40164-026-00858-1",
-          "source": "MED",
-          "first_publication_date": "2026-11-12"
         }
       ],
       "error": null,
@@ -470,10 +470,19 @@
       "query": "broad henipavirus Fc vaccine",
       "url": "https://europepmc.org/search?query=broad%20henipavirus%20Fc%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:40Z",
+      "checked_at": "2026-12-07T20:55:19Z",
       "ok": true,
-      "result_count": 195,
+      "result_count": 197,
       "top_results": [
+        {
+          "title": "RIG-I-MAVS-IFN-NOXA axis coordinates antiviral innate response and apoptosis during parahenipavirus infection.",
+          "journal": "Front Microbiol",
+          "year": "2026",
+          "pmid": "43105080",
+          "doi": "10.3389/fmicb.2026.1999785",
+          "source": "MED",
+          "first_publication_date": "2026-11-13"
+        },
         {
           "title": "Immunogenicity of an Fc-Fused Nipah Virus Attachment Glycoprotein Vaccine Candidate.",
           "journal": "Viruses",
@@ -502,22 +511,13 @@
           "first_publication_date": "2026-09-01"
         },
         {
-          "title": "Suidae iPSC-derived macrophages as models for investigating susceptibility and resilience to African swine fever virus.",
-          "journal": "Stem Cell Reports",
+          "title": "Isolation and characterisation of Nipah virus neutralising candidate therapeutic monoclonal antibodies from an mRNA-immunised pig",
+          "journal": null,
           "year": "2026",
-          "pmid": "42561938",
-          "doi": "10.1016/j.stemcr.2026.103046",
-          "source": "MED",
-          "first_publication_date": "2026-08-06"
-        },
-        {
-          "title": "Respiratory mucosal vaccines for emerging viruses: promise and challenges.",
-          "journal": "J Virol",
-          "year": "2026",
-          "pmid": "42489461",
-          "doi": "10.1128/jvi.01748-25",
-          "source": "MED",
-          "first_publication_date": "2026-07-23"
+          "pmid": null,
+          "doi": "10.64898/2026.08.28.745669",
+          "source": "PPR",
+          "first_publication_date": "2026-08-30"
         }
       ],
       "error": null,
@@ -530,9 +530,9 @@
       "query": "Nipah virus-like particle vaccine",
       "url": "https://europepmc.org/search?query=Nipah%20virus-like%20particle%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:46Z",
+      "checked_at": "2026-12-07T20:55:20Z",
       "ok": true,
-      "result_count": 1176,
+      "result_count": 1178,
       "top_results": [
         {
           "title": "Proteolysis-targeting chimeras (PROTACs) in cancer, inflammatory, and viral diseases.",
@@ -562,6 +562,15 @@
           "first_publication_date": "2026-11-19"
         },
         {
+          "title": "mRNA vaccines for zoonotic and veterinary diseases: translational barriers, delivery innovations, and strategic integration within the One Health framework.",
+          "journal": "Front Vet Sci",
+          "year": "2026",
+          "pmid": "43122160",
+          "doi": "10.3389/fvets.2026.1971000",
+          "source": "MED",
+          "first_publication_date": "2026-11-17"
+        },
+        {
           "title": "Viral persistence and post-acute outcomes following high-consequence negative-sense RNA virus infections.",
           "journal": "Virulence",
           "year": "2026",
@@ -569,15 +578,6 @@
           "doi": "10.1080/21505594.2026.2757948",
           "source": "MED",
           "first_publication_date": "2026-11-17"
-        },
-        {
-          "title": "CAR immunotherapy for cancer: from ex vivo manufacturing to in vivo immune cell engineering.",
-          "journal": "Exp Hematol Oncol",
-          "year": "2026",
-          "pmid": "43021386",
-          "doi": "10.1186/s40164-026-00858-1",
-          "source": "MED",
-          "first_publication_date": "2026-11-12"
         }
       ],
       "error": null,
@@ -590,7 +590,7 @@
       "query": "DNA-launched Nipah virus vaccines therapeutics",
       "url": "https://europepmc.org/search?query=DNA-launched%20Nipah%20virus%20vaccines%20therapeutics",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:23:50Z",
+      "checked_at": "2026-12-07T20:55:25Z",
       "ok": true,
       "result_count": 102,
       "top_results": [
@@ -650,9 +650,9 @@
       "query": "live attenuated Nipah vaccine",
       "url": "https://europepmc.org/search?query=live%20attenuated%20Nipah%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:01Z",
+      "checked_at": "2026-12-07T20:55:29Z",
       "ok": true,
-      "result_count": 1236,
+      "result_count": 1241,
       "top_results": [
         {
           "title": "Proteolysis-targeting chimeras (PROTACs) in cancer, inflammatory, and viral diseases.",
@@ -691,13 +691,13 @@
           "first_publication_date": "2026-11-19"
         },
         {
-          "title": "Therapeutic and Prophylactic Agents for Viral Diseases: Current Status, Challenges, and Future Prospects.",
-          "journal": "MedComm (2020)",
+          "title": "mRNA vaccines for zoonotic and veterinary diseases: translational barriers, delivery innovations, and strategic integration within the One Health framework.",
+          "journal": "Front Vet Sci",
           "year": "2026",
-          "pmid": "43011527",
-          "doi": "10.1002/mco2.71024",
+          "pmid": "43122160",
+          "doi": "10.3389/fvets.2026.1971000",
           "source": "MED",
-          "first_publication_date": "2026-11-09"
+          "first_publication_date": "2026-11-17"
         }
       ],
       "error": null,
@@ -710,7 +710,7 @@
       "query": "Equivac HeV Hendra vaccine",
       "url": "https://europepmc.org/search?query=Equivac%20HeV%20Hendra%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:04Z",
+      "checked_at": "2026-12-07T20:55:29Z",
       "ok": true,
       "result_count": 95,
       "top_results": [
@@ -770,7 +770,7 @@
       "query": "Cedar virus surrogate henipavirus",
       "url": "https://europepmc.org/search?query=Cedar%20virus%20surrogate%20henipavirus",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:07Z",
+      "checked_at": "2026-12-07T20:55:34Z",
       "ok": true,
       "result_count": 48,
       "top_results": [
@@ -830,12 +830,49 @@
       "query": "Ghanaian bat henipavirus Mojiang Angavokely vaccine",
       "url": "https://europepmc.org/search?query=Ghanaian%20bat%20henipavirus%20Mojiang%20Angavokely%20vaccine",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:09Z",
-      "ok": false,
-      "result_count": null,
-      "top_results": [],
-      "error": "HTTPError: 503 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Ghanaian+bat+henipavirus+Mojiang+Angavokely+vaccine&format=json&pageSize=5&sort=FIRST_PDATE_D+desc",
-      "status_code": 503
+      "checked_at": "2026-12-07T20:55:35Z",
+      "ok": true,
+      "result_count": 4,
+      "top_results": [
+        {
+          "title": "Trafficking and Activation of &lt;i&gt;Henipavirus&lt;/i&gt;, &lt;i&gt;Parahenipavirus,&lt;/i&gt; and Henipa-like Virus Fusion Proteins.",
+          "journal": "Viruses",
+          "year": "2025",
+          "pmid": "40573457",
+          "doi": "10.3390/v17060866",
+          "source": "MED",
+          "first_publication_date": "2025-06-19"
+        },
+        {
+          "title": "Ephrin B1 and B2 Mediate Cedar Virus Entry into Egyptian Fruit Bat Cells.",
+          "journal": "Viruses",
+          "year": "2025",
+          "pmid": "40285015",
+          "doi": "10.3390/v17040573",
+          "source": "MED",
+          "first_publication_date": "2025-04-16"
+        },
+        {
+          "title": "The cryo-EM structure of homotetrameric attachment glycoprotein from langya henipavirus.",
+          "journal": "Nat Commun",
+          "year": "2024",
+          "pmid": "38280880",
+          "doi": "10.1038/s41467-024-45202-5",
+          "source": "MED",
+          "first_publication_date": "2024-01-27"
+        },
+        {
+          "title": "Pathogenicity and virulence of henipaviruses.",
+          "journal": "Virulence",
+          "year": "2023",
+          "pmid": "37948320",
+          "doi": "10.1080/21505594.2023.2273684",
+          "source": "MED",
+          "first_publication_date": "2023-11-10"
+        }
+      ],
+      "error": null,
+      "status_code": 200
     },
     {
       "system": "Europe PMC",
@@ -844,7 +881,7 @@
       "query": "Salt Gully virus henipavirus",
       "url": "https://europepmc.org/search?query=%22Salt%20Gully%20virus%22%20henipavirus",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:21Z",
+      "checked_at": "2026-12-07T20:55:42Z",
       "ok": true,
       "result_count": 7,
       "top_results": [
@@ -904,9 +941,9 @@
       "query": "m102.4 henipavirus phase 1",
       "url": "https://europepmc.org/search?query=m102.4%20henipavirus%20phase%201",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:30Z",
+      "checked_at": "2026-12-07T20:55:48Z",
       "ok": true,
-      "result_count": 134,
+      "result_count": 135,
       "top_results": [
         {
           "title": "Re-Emergence of Nipah Virus in the Indian Subcontinent: From Immune Evasion to Transmission Dynamics, Risk Assessment and One Health Preparedness.",
@@ -964,7 +1001,7 @@
       "query": "MBP1F5 Nipah",
       "url": "https://europepmc.org/search?query=MBP1F5%20Nipah",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:38Z",
+      "checked_at": "2026-12-07T20:55:50Z",
       "ok": true,
       "result_count": 3,
       "top_results": [
@@ -1006,10 +1043,19 @@
       "query": "remdesivir Nipah virus African green monkeys",
       "url": "https://europepmc.org/search?query=remdesivir%20Nipah%20virus%20African%20green%20monkeys",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:41Z",
+      "checked_at": "2026-12-07T20:56:14Z",
       "ok": true,
-      "result_count": 84,
+      "result_count": 85,
       "top_results": [
+        {
+          "title": "Understanding Marburg Virus Disease From Ecological Spillover to Public Health Threat: A Narrative Review of Current Status and Future Perspectives.",
+          "journal": "Health Sci Rep",
+          "year": "2026",
+          "pmid": "43115475",
+          "doi": "10.1002/hsr2.73574",
+          "source": "MED",
+          "first_publication_date": "2026-11-30"
+        },
         {
           "title": "Re-Emergence of Nipah Virus in the Indian Subcontinent: From Immune Evasion to Transmission Dynamics, Risk Assessment and One Health Preparedness.",
           "journal": "Microorganisms",
@@ -1045,15 +1091,6 @@
           "doi": "10.1186/s42826-026-00299-1",
           "source": "MED",
           "first_publication_date": "2026-09-24"
-        },
-        {
-          "title": "A single-cycle, recombinant VSV platform Nipah vaccine cross-protects against Hendra virus in nonhuman primates.",
-          "journal": "PLoS Pathog",
-          "year": "2026",
-          "pmid": "42771665",
-          "doi": "10.1371/journal.ppat.1014646",
-          "source": "MED",
-          "first_publication_date": "2026-09-22"
         }
       ],
       "error": null,
@@ -1066,7 +1103,7 @@
       "query": "favipiravir Nipah hamster",
       "url": "https://europepmc.org/search?query=favipiravir%20Nipah%20hamster",
       "api_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-      "checked_at": "2026-11-30T20:24:48Z",
+      "checked_at": "2026-12-07T20:56:28Z",
       "ok": true,
       "result_count": 109,
       "top_results": [
